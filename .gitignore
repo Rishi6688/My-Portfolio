@@ -1,11 +1,3 @@
-# Large media
-assets/hero.mp4
-*.mp4
-*.mov
-
-# Duplicate folder
-Rishi/
-
 # OS
 .DS_Store
 Thumbs.db
@@ -13,3 +5,6 @@ Thumbs.db
 # Editor
 .vscode/
 *.suo
+
+# Duplicate folder
+Rishi/
