@@ -165,11 +165,25 @@ CMR Institute of Technology · CGPA 8.55 · 2024 – 2028
 
 <div align="center">
 
-| Channel | |
-|---------|--|
-| Email | [rishireddy696@gmail.com](mailto:rishireddy696@gmail.com) |
-| Phone | [+91 63666 62479](tel:+916366662479) |
-| LinkedIn | [rishita-reddy-b80b53334](https://www.linkedin.com/in/rishita-reddy-b80b53334/) |
+<a href="mailto:rishireddy696@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-rishireddy696%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/rishita-reddy-b80b53334/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Rishita%20Reddy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+&nbsp;&nbsp;
+<a href="tel:+916366662479">
+  <img src="https://img.shields.io/badge/Phone-%2B91%2063666%2062479-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+![Status](https://img.shields.io/badge/Status-Open%20to%20Internships-ff7a2a?style=flat-square&logoColor=white)
+&nbsp;
+![Location](https://img.shields.io/badge/Location-Bengaluru%2C%20India-8fb4f2?style=flat-square&logoColor=white)
+&nbsp;
+![Role](https://img.shields.io/badge/Role-Frontend%20Developer-ffffff?style=flat-square&logoColor=black)
 
 </div>
 

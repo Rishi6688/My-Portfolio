@@ -1,15 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 24" width="1280" height="24">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 30" width="1280" height="30">
   <defs>
-    <linearGradient id="lr" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff7a2a" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#ff7a2a" stop-opacity="0.6"/>
-      <stop offset="50%" stop-color="#ff7a2a" stop-opacity="0.25"/>
-      <stop offset="82%" stop-color="#ff7a2a" stop-opacity="0.6"/>
+    <linearGradient id="fade-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#ff7a2a" stop-opacity="0"/>
+      <stop offset="22%"  stop-color="#ff7a2a" stop-opacity="0.55"/>
+      <stop offset="48%"  stop-color="#ff7a2a" stop-opacity="0.20"/>
+      <stop offset="52%"  stop-color="#ff7a2a" stop-opacity="0.20"/>
+      <stop offset="78%"  stop-color="#ff7a2a" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#ff7a2a" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="fade-l2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#ff7a2a" stop-opacity="0"/>
+      <stop offset="30%"  stop-color="#ff7a2a" stop-opacity="0.12"/>
+      <stop offset="50%"  stop-color="#ff7a2a" stop-opacity="0.06"/>
+      <stop offset="70%"  stop-color="#ff7a2a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ff7a2a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="center-glow" x="-20%" y="-100%" width="140%" height="300%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
   </defs>
-  <rect x="0" y="11" width="1280" height="1" fill="url(#lr)"/>
-  <circle cx="640" cy="12" r="3" fill="#ff7a2a" opacity="0.7"/>
-  <circle cx="620" cy="12" r="1.5" fill="#ff7a2a" opacity="0.4"/>
-  <circle cx="660" cy="12" r="1.5" fill="#ff7a2a" opacity="0.4"/>
+
+  <!-- Lower faint rule -->
+  <rect x="0" y="17" width="1280" height="1" fill="url(#fade-l2)"/>
+  <!-- Main rule -->
+  <rect x="0" y="15" width="1280" height="1" fill="url(#fade-l)"/>
+
+  <!-- Center diamond -->
+  <g transform="translate(640,15)">
+    <!-- Glow -->
+    <circle r="6" fill="#ff7a2a" opacity="0.35" filter="url(#center-glow)"/>
+    <!-- Diamond shape -->
+    <polygon points="0,-5 4,0 0,5 -4,0" fill="#ff7a2a" opacity="0.85"/>
+    <polygon points="0,-3.5 2.5,0 0,3.5 -2.5,0" fill="#ffe0b0" opacity="0.7"/>
+  </g>
+
+  <!-- Side tick marks -->
+  <rect x="538" y="13" width="1" height="5" fill="#ff7a2a" opacity="0.4"/>
+  <rect x="742" y="13" width="1" height="5" fill="#ff7a2a" opacity="0.4"/>
+  <rect x="490" y="14" width="1" height="3" fill="#ff7a2a" opacity="0.2"/>
+  <rect x="790" y="14" width="1" height="3" fill="#ff7a2a" opacity="0.2"/>
 </svg>
